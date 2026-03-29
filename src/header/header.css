@@ -1,0 +1,38 @@
+header {
+  width: 100%;
+  margin: 0 auto;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  z-index: 10;
+  backdrop-filter: blur(20px);
+  background-color: rgba(0, 0, 0, 0.192);
+  @media screen and (max-width: 620px) {
+    padding: 0 20px;
+  }
+}
+.shopping-cart {
+  cursor: pointer;
+  position: relative;
+}
+span {
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ff4848;
+  color: white;
+  font-size: 14px;
+}
+h2{
+    font-size: 34px;
+    /* border: 2px solid; */
+    font-weight: 600;
+}

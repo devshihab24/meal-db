@@ -1,0 +1,56 @@
+main {
+  width: 85%;
+  margin: 0 auto;
+  /* display: grid;
+  grid-template-columns: 3fr ; */
+  /* padding: 20px 0; */
+  @media screen and (max-width: 620px) {
+    width: 90%;
+  }
+}
+main.show-cart .cart-container {
+  right: 0;
+}
+
+.cart-container {
+  position: fixed;
+  top: 90px;
+  right: -400px;
+  bottom: 0;
+  display: grid;
+  grid-template-rows: 50px 1fr 50px;
+  transition: all 0.3s linear;
+  @media screen and (max-width:620px){
+    top: 50px;
+  }
+  /* border: 2px solid red; */
+}
+
+.cart-btn {
+  padding: 10px 0;
+  width: 100%;
+  background-color: rgb(255, 222, 6);
+  color: black;
+  height: 100%;
+  cursor: pointer;
+}
+.cart-btn:nth-child(2) {
+  background-color: white;
+}
+
+.cart-item-container {
+  scrollbar-width: none;
+  overflow: auto;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 1fr 70px 30px 30px 50px ;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  background-color: gray;
+}
+.cart-item:nth-child(even) {
+  background-color: rgb(80, 78, 78);
+}
